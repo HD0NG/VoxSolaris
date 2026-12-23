@@ -1,0 +1,13 @@
+{
+  "0.60": {
+    "file": "/Users/hdong/Projects/VoxSolaris2/revision/phase_b/out/lidar/reclassified_seed0.60.laz",
+    "building_points": 9655
+  },
+  "0.80": {
+    "file": "/Users/hdong/Projects/VoxSolaris2/revision/phase_b/out/lidar/reclassified_seed0.80.laz",
+    "building_points": 4006
+  },
+  "0.70 (as run)": {
+    "building_points": 8805
+  }
+}

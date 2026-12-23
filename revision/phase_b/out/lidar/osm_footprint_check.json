@@ -1,0 +1,228 @@
+{
+ "source": "OpenStreetMap contributors (ODbL), Overpass API",
+ "data_timestamp": "2026-10-21T03:30:50Z",
+ "footprints_downloaded": 23,
+ "settings": {
+  "min_area_m2": 20.0,
+  "buffer_m": 1.0,
+  "min_returns": 10,
+  "min_share": 0.5,
+  "min_hag_m": 2.0
+ },
+ "used_tile500": {
+  "reference_footprints": 16,
+  "reference_footprints_detected": 11,
+  "object_completeness": 0.688,
+  "building_returns": 8805,
+  "clusters": 11,
+  "clusters_in_footprints": 10,
+  "object_correctness": 0.909,
+  "cluster_detail": [
+   {
+    "returns": 2006,
+    "share_in_footprints": 0.61
+   },
+   {
+    "returns": 1055,
+    "share_in_footprints": 0.74
+   },
+   {
+    "returns": 1146,
+    "share_in_footprints": 0.9
+   },
+   {
+    "returns": 269,
+    "share_in_footprints": 0.77
+   },
+   {
+    "returns": 649,
+    "share_in_footprints": 0.93
+   },
+   {
+    "returns": 444,
+    "share_in_footprints": 0.66
+   },
+   {
+    "returns": 481,
+    "share_in_footprints": 0.99
+   },
+   {
+    "returns": 430,
+    "share_in_footprints": 0.0
+   },
+   {
+    "returns": 1274,
+    "share_in_footprints": 0.93
+   },
+   {
+    "returns": 274,
+    "share_in_footprints": 0.73
+   },
+   {
+    "returns": 753,
+    "share_in_footprints": 0.83
+   }
+  ],
+  "unclustered_returns": 24,
+  "undetected_footprint_areas_m2": [
+   42,
+   28,
+   28,
+   28,
+   174
+  ],
+  "point_correctness": 0.753,
+  "roof_returns_in_footprints": 7413,
+  "point_completeness": 0.732,
+  "array_house_detected": true,
+  "object_completeness_pct": 69,
+  "object_correctness_pct": 91,
+  "point_correctness_pct": 75,
+  "point_completeness_pct": 73,
+  "reference_footprints_missed": 5,
+  "undetected_below_50m2": 4,
+  "undetected_largest_m2": 174
+ },
+ "used_area200": {
+  "reference_footprints": 9,
+  "reference_footprints_detected": 6,
+  "object_completeness": 0.667,
+  "building_returns": 3673,
+  "clusters": 6,
+  "clusters_in_footprints": 5,
+  "object_correctness": 0.833,
+  "cluster_detail": [
+   {
+    "returns": 269,
+    "share_in_footprints": 0.77
+   },
+   {
+    "returns": 649,
+    "share_in_footprints": 0.93
+   },
+   {
+    "returns": 431,
+    "share_in_footprints": 0.0
+   },
+   {
+    "returns": 1273,
+    "share_in_footprints": 0.94
+   },
+   {
+    "returns": 274,
+    "share_in_footprints": 0.73
+   },
+   {
+    "returns": 753,
+    "share_in_footprints": 0.83
+   }
+  ],
+  "unclustered_returns": 24,
+  "undetected_footprint_areas_m2": [
+   28,
+   28,
+   28
+  ],
+  "point_correctness": 0.77,
+  "roof_returns_in_footprints": 2961,
+  "point_completeness": 0.752,
+  "array_house_detected": true,
+  "object_completeness_pct": 67,
+  "object_correctness_pct": 83,
+  "point_correctness_pct": 77,
+  "point_completeness_pct": 75,
+  "reference_footprints_missed": 3,
+  "undetected_below_50m2": 3,
+  "undetected_largest_m2": 28
+ },
+ "unmapped_objects_area200": [
+  {
+   "returns": 431,
+   "distance_m": 22.0,
+   "azimuth_deg": 107.0,
+   "extent_m": [
+    11.0,
+    9.0
+   ],
+   "hag_p10_m": 3.4,
+   "hag_p90_m": 4.7,
+   "top_elevation_from_bank1_max_deg": 8.9,
+   "nearest_footprint_m": 14.0
+  }
+ ],
+ "unmapped_objects_original_classes": {
+  "5": 431
+ },
+ "planarity_P0.60_area200": {
+  "reference_footprints": 9,
+  "reference_footprints_detected": 8,
+  "object_completeness": 0.889,
+  "building_returns": 12908,
+  "clusters": null,
+  "clusters_in_footprints": null,
+  "object_correctness": null,
+  "cluster_detail": null,
+  "unclustered_returns": null,
+  "undetected_footprint_areas_m2": [
+   28
+  ],
+  "point_correctness": 0.166,
+  "roof_returns_in_footprints": 2961,
+  "point_completeness": 0.601,
+  "array_house_detected": true,
+  "object_completeness_pct": 89,
+  "point_correctness_pct": 17,
+  "point_completeness_pct": 60,
+  "reference_footprints_missed": 1,
+  "undetected_below_50m2": 1,
+  "undetected_largest_m2": 28
+ },
+ "planarity_P0.70_area200": {
+  "reference_footprints": 9,
+  "reference_footprints_detected": 8,
+  "object_completeness": 0.889,
+  "building_returns": 4804,
+  "clusters": null,
+  "clusters_in_footprints": null,
+  "object_correctness": null,
+  "cluster_detail": null,
+  "unclustered_returns": null,
+  "undetected_footprint_areas_m2": [
+   28
+  ],
+  "point_correctness": 0.314,
+  "roof_returns_in_footprints": 2961,
+  "point_completeness": 0.427,
+  "array_house_detected": true,
+  "object_completeness_pct": 89,
+  "point_correctness_pct": 31,
+  "point_completeness_pct": 43,
+  "reference_footprints_missed": 1,
+  "undetected_below_50m2": 1,
+  "undetected_largest_m2": 28
+ },
+ "planarity_P0.80_area200": {
+  "reference_footprints": 9,
+  "reference_footprints_detected": 8,
+  "object_completeness": 0.889,
+  "building_returns": 1432,
+  "clusters": null,
+  "clusters_in_footprints": null,
+  "object_correctness": null,
+  "cluster_detail": null,
+  "unclustered_returns": null,
+  "undetected_footprint_areas_m2": [
+   28
+  ],
+  "point_correctness": 0.554,
+  "roof_returns_in_footprints": 2961,
+  "point_completeness": 0.23,
+  "array_house_detected": true,
+  "object_completeness_pct": 89,
+  "point_correctness_pct": 55,
+  "point_completeness_pct": 23,
+  "reference_footprints_missed": 1,
+  "undetected_below_50m2": 1,
+  "undetected_largest_m2": 28
+ }
+}

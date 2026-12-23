@@ -1,0 +1,11 @@
+# Regenerable outputs of the revision scripts (see README.md)
+__pycache__/
+_vendor_fmi/
+phase_a/out/sam/
+phase_a/out/sam_b1_match/
+phase_b/out/*.pkl
+phase_b/out/lidar/*.laz
+phase_b/out/sams/
+phase_b/out/sams_paper/cfg_*/
+atlas/data.json
+atlas/voxsolaris_revision.html

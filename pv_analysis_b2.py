@@ -4,7 +4,8 @@ pv_analysis.py — Refined PV shadow analysis module.
 Key features:
   1. Separated beam vs. diffuse irradiance attenuation (Beer-Lambert).
   2. Unified site configuration via SiteConfig dataclass.
-  3. Robust timezone handling: inverter confirmed as fixed UTC+3.
+  3. Timezone handling: the logger runs on Finnish local time with daylight saving; it is
+     treated as UTC+3, which holds in summer time (all evaluated days, April-October 2021).
   4. Shadow matrix smoothed once at load time.
   5. Proper nighttime handling — no shadow lookup when sun is below horizon.
   6. Fixed surface albedo (0.12; no on-site reflected-radiation data).
@@ -58,7 +59,8 @@ class SiteConfig:
     # Timezone of LOCAL civil time (for plotting, sun position, etc.)
     local_tz: str = "Europe/Helsinki"
 
-    # Inverter logger timezone — FIXED UTC+3 (confirmed via sunrise analysis)
+    # Inverter logger: Finnish local time with daylight saving (the logs lack 03:00-04:00 on each spring
+    # clock change). Treated as UTC+3, which holds in summer time (all evaluated days).
     inverter_utc_offset_hours: int = 3
 
     # Shadow-matrix smoothing (applied once at load time)
@@ -381,7 +383,7 @@ def load_inverter_data(
     File format: Fronius Symo Finnish export
       - Row 0: Finnish headers (Paivamaara ja aika, Energia, ...)
       - Row 1: Units ([dd.MM.yyyy HH:mm], [Wh], ...)
-      - Data from row 2, timestamps FIXED UTC+3
+      - Data from row 2, timestamps in local time (UTC+3 in summer time)
 
     Parameters
     ----------
@@ -576,9 +578,10 @@ def _inverter_to_local_naive(
     cfg: SiteConfig,
 ) -> pd.DataFrame:
     """
-    Convert inverter timestamps (fixed UTC+3) to local naive time.
+    Convert inverter timestamps to local naive time, treating them as UTC+3.
 
-    The inverter always logs in UTC+3 regardless of DST.
+    The logger follows daylight saving time, so this is exact in summer time (all evaluated
+    days); in winter time, the -1 hour correction below would be wrong.
     Helsinki civil time is UTC+2 (winter) or UTC+3 (summer).
 
     Correction: local_naive = inverter_time + (local_offset - 3)
@@ -611,7 +614,7 @@ def pv_analysis(
 
     Timezone flow:
       - df_extra: UTC (from FMI/CAMS)
-      - Inverter data: fixed UTC+3 -> converted to local naive
+      - Inverter data: treated as UTC+3 -> converted to local naive
       - Forecasts: computed in UTC -> shifted to local naive
       - All outputs aligned to a local-time full-day index
 

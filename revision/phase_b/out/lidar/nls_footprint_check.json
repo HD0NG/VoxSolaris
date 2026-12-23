@@ -1,0 +1,214 @@
+{
+ "source": "National Land Survey of Finland, Topographic Database (CC BY 4.0), OGC API Features",
+ "data_timestamp": "2026-10-21T04:03:51.099606197Z",
+ "feature_dates": [
+  "2025-03-25",
+  "2025-03-25"
+ ],
+ "location_accuracy_m": [
+  3.0,
+  5.0
+ ],
+ "footprints_downloaded": 23,
+ "settings": {
+  "min_area_m2": 20.0,
+  "buffer_m": 1.0,
+  "min_returns": 10,
+  "min_share": 0.5,
+  "min_hag_m": 2.0
+ },
+ "used_tile500": {
+  "reference_footprints": 16,
+  "reference_footprints_detected": 12,
+  "object_completeness": 0.75,
+  "building_returns": 8805,
+  "clusters": 11,
+  "clusters_in_footprints": 11,
+  "object_correctness": 1.0,
+  "cluster_detail": [
+   {
+    "returns": 2006,
+    "share_in_footprints": 0.64
+   },
+   {
+    "returns": 1055,
+    "share_in_footprints": 0.78
+   },
+   {
+    "returns": 1146,
+    "share_in_footprints": 0.95
+   },
+   {
+    "returns": 269,
+    "share_in_footprints": 0.91
+   },
+   {
+    "returns": 649,
+    "share_in_footprints": 0.86
+   },
+   {
+    "returns": 444,
+    "share_in_footprints": 0.68
+   },
+   {
+    "returns": 481,
+    "share_in_footprints": 1.0
+   },
+   {
+    "returns": 430,
+    "share_in_footprints": 1.0
+   },
+   {
+    "returns": 1274,
+    "share_in_footprints": 0.89
+   },
+   {
+    "returns": 274,
+    "share_in_footprints": 0.88
+   },
+   {
+    "returns": 753,
+    "share_in_footprints": 0.86
+   }
+  ],
+  "unclustered_returns": 24,
+  "undetected_footprint_areas_m2": [
+   35,
+   23,
+   170,
+   25
+  ],
+  "point_correctness": 0.821,
+  "roof_returns_in_footprints": 7732,
+  "point_completeness": 0.768,
+  "array_house_detected": true,
+  "object_completeness_pct": 75,
+  "object_correctness_pct": 100,
+  "point_correctness_pct": 82,
+  "point_completeness_pct": 77,
+  "reference_footprints_missed": 4,
+  "undetected_below_50m2": 3,
+  "undetected_largest_m2": 170
+ },
+ "used_area200": {
+  "reference_footprints": 9,
+  "reference_footprints_detected": 7,
+  "object_completeness": 0.778,
+  "building_returns": 3673,
+  "clusters": 6,
+  "clusters_in_footprints": 6,
+  "object_correctness": 1.0,
+  "cluster_detail": [
+   {
+    "returns": 269,
+    "share_in_footprints": 0.91
+   },
+   {
+    "returns": 649,
+    "share_in_footprints": 0.86
+   },
+   {
+    "returns": 431,
+    "share_in_footprints": 1.0
+   },
+   {
+    "returns": 1273,
+    "share_in_footprints": 0.89
+   },
+   {
+    "returns": 274,
+    "share_in_footprints": 0.88
+   },
+   {
+    "returns": 753,
+    "share_in_footprints": 0.86
+   }
+  ],
+  "unclustered_returns": 24,
+  "undetected_footprint_areas_m2": [
+   35,
+   23
+  ],
+  "point_correctness": 0.888,
+  "roof_returns_in_footprints": 3227,
+  "point_completeness": 0.792,
+  "array_house_detected": true,
+  "object_completeness_pct": 78,
+  "object_correctness_pct": 100,
+  "point_correctness_pct": 89,
+  "point_completeness_pct": 79,
+  "reference_footprints_missed": 2,
+  "undetected_below_50m2": 2,
+  "undetected_largest_m2": 35
+ },
+ "unmapped_objects_area200": [],
+ "unmapped_objects_original_classes": {},
+ "planarity_P0.60_area200": {
+  "reference_footprints": 9,
+  "reference_footprints_detected": 9,
+  "object_completeness": 1.0,
+  "building_returns": 12908,
+  "clusters": null,
+  "clusters_in_footprints": null,
+  "object_correctness": null,
+  "cluster_detail": null,
+  "unclustered_returns": null,
+  "undetected_footprint_areas_m2": [],
+  "point_correctness": 0.19,
+  "roof_returns_in_footprints": 3227,
+  "point_completeness": 0.668,
+  "array_house_detected": true,
+  "object_completeness_pct": 100,
+  "point_correctness_pct": 19,
+  "point_completeness_pct": 67,
+  "reference_footprints_missed": 0,
+  "undetected_below_50m2": 0,
+  "undetected_largest_m2": 0
+ },
+ "planarity_P0.70_area200": {
+  "reference_footprints": 9,
+  "reference_footprints_detected": 9,
+  "object_completeness": 1.0,
+  "building_returns": 4804,
+  "clusters": null,
+  "clusters_in_footprints": null,
+  "object_correctness": null,
+  "cluster_detail": null,
+  "unclustered_returns": null,
+  "undetected_footprint_areas_m2": [],
+  "point_correctness": 0.36,
+  "roof_returns_in_footprints": 3227,
+  "point_completeness": 0.483,
+  "array_house_detected": true,
+  "object_completeness_pct": 100,
+  "point_correctness_pct": 36,
+  "point_completeness_pct": 48,
+  "reference_footprints_missed": 0,
+  "undetected_below_50m2": 0,
+  "undetected_largest_m2": 0
+ },
+ "planarity_P0.80_area200": {
+  "reference_footprints": 9,
+  "reference_footprints_detected": 8,
+  "object_completeness": 0.889,
+  "building_returns": 1432,
+  "clusters": null,
+  "clusters_in_footprints": null,
+  "object_correctness": null,
+  "cluster_detail": null,
+  "unclustered_returns": null,
+  "undetected_footprint_areas_m2": [
+   35
+  ],
+  "point_correctness": 0.636,
+  "roof_returns_in_footprints": 3227,
+  "point_completeness": 0.256,
+  "array_house_detected": true,
+  "object_completeness_pct": 89,
+  "point_correctness_pct": 64,
+  "point_completeness_pct": 26,
+  "reference_footprints_missed": 1,
+  "undetected_below_50m2": 1,
+  "undetected_largest_m2": 35
+ }
+}

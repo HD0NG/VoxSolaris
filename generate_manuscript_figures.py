@@ -49,7 +49,9 @@ PROJECT_DIR = Path(__file__).resolve().parent
 ARTICLE_FIG_DIR = Path(
     os.environ.get(
         "VOXSOLARIS_ARTICLE_FIG_DIR",
-        "/Users/hdong/Projects/VoxSolaris_Article/figs",
+        str(PROJECT_DIR.parent / "VoxSolaris_Article/figs")
+        if (PROJECT_DIR.parent / "VoxSolaris_Article").exists()
+        else str(PROJECT_DIR / "figures"),
     )
 )
 

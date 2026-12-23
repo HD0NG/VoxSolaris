@@ -1,0 +1,278 @@
+{
+  "timing_B1": {
+    "mean_rmse_by_lag": {
+      "rmse_shaded_day": {
+        "-60": 401.0,
+        "-55": 379.3,
+        "-50": 359.0,
+        "-45": 341.0,
+        "-40": 326.5,
+        "-35": 316.7,
+        "-30": 312.8,
+        "-25": 315.4,
+        "-20": 324.3,
+        "-15": 338.5,
+        "-10": 356.4,
+        "-5": 377.0,
+        "0": 399.1,
+        "5": 421.7,
+        "10": 444.5,
+        "15": 467.2
+      },
+      "rmse_base_clean": {
+        "-60": 163.8,
+        "-55": 154.6,
+        "-50": 147.0,
+        "-45": 141.0,
+        "-40": 124.1,
+        "-35": 121.3,
+        "-30": 116.5,
+        "-25": 115.6,
+        "-20": 118.4,
+        "-15": 122.3,
+        "-10": 126.9,
+        "-5": 132.9,
+        "0": 140.3,
+        "5": 147.3,
+        "10": 154.4,
+        "15": 161.7
+      },
+      "rmse_shaded_clean": {
+        "-60": 211.3,
+        "-55": 192.8,
+        "-50": 177.1,
+        "-45": 164.1,
+        "-40": 139.2,
+        "-35": 129.2,
+        "-30": 114.2,
+        "-25": 105.2,
+        "-20": 101.1,
+        "-15": 99.9,
+        "-10": 101.7,
+        "-5": 106.5,
+        "0": 112.9,
+        "5": 121.0,
+        "10": 130.3,
+        "15": 140.7
+      }
+    },
+    "best_lag_mean_shaded_fullday": -30,
+    "best_lag_mean_base_unshaded": -25,
+    "best_lag_mean_shaded_unshaded": -15,
+    "per_day": [
+      {
+        "day": "2021-04-17",
+        "best_lag_shaded_fullday": -25,
+        "best_lag_base_unshaded": null,
+        "n_clean": 8
+      },
+      {
+        "day": "2021-04-19",
+        "best_lag_shaded_fullday": -25,
+        "best_lag_base_unshaded": null,
+        "n_clean": 8
+      },
+      {
+        "day": "2021-04-16",
+        "best_lag_shaded_fullday": -25,
+        "best_lag_base_unshaded": null,
+        "n_clean": 3
+      },
+      {
+        "day": "2021-07-03",
+        "best_lag_shaded_fullday": -30,
+        "best_lag_base_unshaded": -35,
+        "n_clean": 49
+      },
+      {
+        "day": "2021-05-13",
+        "best_lag_shaded_fullday": -35,
+        "best_lag_base_unshaded": -35,
+        "n_clean": 18
+      },
+      {
+        "day": "2021-05-12",
+        "best_lag_shaded_fullday": -30,
+        "best_lag_base_unshaded": -20,
+        "n_clean": 17
+      },
+      {
+        "day": "2021-07-04",
+        "best_lag_shaded_fullday": -35,
+        "best_lag_base_unshaded": -25,
+        "n_clean": 49
+      },
+      {
+        "day": "2021-09-27",
+        "best_lag_shaded_fullday": -30,
+        "best_lag_base_unshaded": null,
+        "n_clean": 0
+      },
+      {
+        "day": "2021-06-09",
+        "best_lag_shaded_fullday": -35,
+        "best_lag_base_unshaded": -40,
+        "n_clean": 49
+      },
+      {
+        "day": "2021-07-26",
+        "best_lag_shaded_fullday": -35,
+        "best_lag_base_unshaded": -30,
+        "n_clean": 19
+      }
+    ]
+  },
+  "timing_B2": {
+    "mean_rmse_by_lag": {
+      "rmse_shaded_day": {
+        "-60": 324.5,
+        "-55": 313.0,
+        "-50": 304.0,
+        "-45": 297.8,
+        "-40": 294.5,
+        "-35": 294.2,
+        "-30": 297.7,
+        "-25": 305.8,
+        "-20": 318.1,
+        "-15": 333.4,
+        "-10": 351.0,
+        "-5": 370.5,
+        "0": 392.0,
+        "5": 413.8,
+        "10": 436.6,
+        "15": 459.9
+      }
+    },
+    "best_lag_mean_shaded_fullday": -35,
+    "best_lag_mean_base_unshaded": null,
+    "best_lag_mean_shaded_unshaded": null,
+    "per_day": [
+      {
+        "day": "2021-04-17",
+        "best_lag_shaded_fullday": -35,
+        "best_lag_base_unshaded": null,
+        "n_clean": 0
+      },
+      {
+        "day": "2021-04-19",
+        "best_lag_shaded_fullday": -35,
+        "best_lag_base_unshaded": null,
+        "n_clean": 0
+      },
+      {
+        "day": "2021-04-16",
+        "best_lag_shaded_fullday": -45,
+        "best_lag_base_unshaded": null,
+        "n_clean": 0
+      },
+      {
+        "day": "2021-07-03",
+        "best_lag_shaded_fullday": -30,
+        "best_lag_base_unshaded": null,
+        "n_clean": 0
+      },
+      {
+        "day": "2021-05-13",
+        "best_lag_shaded_fullday": -45,
+        "best_lag_base_unshaded": null,
+        "n_clean": 0
+      },
+      {
+        "day": "2021-05-12",
+        "best_lag_shaded_fullday": -40,
+        "best_lag_base_unshaded": null,
+        "n_clean": 0
+      },
+      {
+        "day": "2021-07-04",
+        "best_lag_shaded_fullday": -30,
+        "best_lag_base_unshaded": null,
+        "n_clean": 0
+      },
+      {
+        "day": "2021-09-27",
+        "best_lag_shaded_fullday": -55,
+        "best_lag_base_unshaded": null,
+        "n_clean": 0
+      },
+      {
+        "day": "2021-06-09",
+        "best_lag_shaded_fullday": -25,
+        "best_lag_base_unshaded": null,
+        "n_clean": 0
+      },
+      {
+        "day": "2021-07-26",
+        "best_lag_shaded_fullday": -45,
+        "best_lag_base_unshaded": null,
+        "n_clean": 0
+      }
+    ]
+  },
+  "dc_ac": {
+    "n_samples": 31022,
+    "mpp1_share_vs_dc_ratio_median_abs_diff": 0.0009416654661454638,
+    "inverter_eta_energy_weighted": 0.9520026596483304,
+    "inverter_eta_by_dc_power_W": {
+      "(100, 500]": 0.8803,
+      "(500, 1000]": 0.9393,
+      "(1000, 2000]": 0.9533,
+      "(2000, 3000]": 0.9603,
+      "(3000, 4000]": 0.961,
+      "(4000, 6000]": 0.9638,
+      "(6000, 9000]": 0.9658
+    },
+    "note": "V and I are 5-min logger values; AC is interval energy x 12. Ratios are indicative."
+  },
+  "implied_factor_B1_used_0.80": {
+    "n": 364,
+    "meas_dc_over_model_dc": 0.845,
+    "meas_ac_over_model_dc": 0.813,
+    "meas_ac_over_meas_dc": 0.963
+  },
+  "implied_factor_B2_used_0.85": {
+    "n": 52,
+    "meas_dc_over_model_dc": 0.89,
+    "meas_ac_over_model_dc": 0.857,
+    "meas_ac_over_meas_dc": 0.964
+  },
+  "anchor_sensitivity_B1": {
+    "published_anchor_532882.50": {
+      "clear_RMSE_s": 312.8,
+      "clear_Eerr_s": 9.33,
+      "full_RMSE_s": 416.7,
+      "full_R2_s": 0.661,
+      "full_Eerr_s": -6.72
+    },
+    "current_anchor_532882.00": {
+      "clear_RMSE_s": 327.6,
+      "clear_Eerr_s": 10.19,
+      "full_RMSE_s": 421.2,
+      "full_R2_s": 0.654,
+      "full_Eerr_s": -5.82
+    }
+  },
+  "monthly_shaded_energy_error_pct": {
+    "published_northSAM_only": {
+      "5": -4.7,
+      "6": -2.9,
+      "7": -2.9,
+      "8": -7.7,
+      "9": -26.3
+    },
+    "intended_N+S": {
+      "5": -3.8,
+      "6": -3.0,
+      "7": -2.3,
+      "8": -4.4,
+      "9": -12.7
+    },
+    "B1": {
+      "5": -8.8,
+      "6": -8.8,
+      "7": -6.6,
+      "8": -5.1,
+      "9": 2.8
+    }
+  }
+}

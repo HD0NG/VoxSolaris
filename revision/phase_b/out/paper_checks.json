@@ -1,0 +1,83 @@
+{
+ "conversion": {
+  "open_rack": {
+   "B1": {
+    "n": 318,
+    "meas_ac_over_model_dc": 0.816,
+    "meas_dc_over_model_dc": 0.847,
+    "meas_ac_over_meas_dc": 0.963,
+    "meas_ac_over_model_dc_2dp": 0.82,
+    "meas_dc_over_model_dc_2dp": 0.85,
+    "meas_ac_over_meas_dc_2dp": 0.96
+   },
+   "B2": {
+    "n": 12,
+    "meas_ac_over_model_dc": 0.855,
+    "meas_dc_over_model_dc": 0.887,
+    "meas_ac_over_meas_dc": 0.964,
+    "meas_ac_over_model_dc_2dp": 0.85,
+    "meas_dc_over_model_dc_2dp": 0.89,
+    "meas_ac_over_meas_dc_2dp": 0.96
+   }
+  },
+  "close_mount": {
+   "B1": {
+    "n": 318,
+    "meas_ac_over_model_dc": 0.873,
+    "meas_dc_over_model_dc": 0.907,
+    "meas_ac_over_meas_dc": 0.963,
+    "meas_ac_over_model_dc_2dp": 0.87,
+    "meas_dc_over_model_dc_2dp": 0.91,
+    "meas_ac_over_meas_dc_2dp": 0.96
+   },
+   "B2": {
+    "n": 12,
+    "meas_ac_over_model_dc": 0.922,
+    "meas_dc_over_model_dc": 0.956,
+    "meas_ac_over_meas_dc": 0.964,
+    "meas_ac_over_model_dc_2dp": 0.92,
+    "meas_dc_over_model_dc_2dp": 0.96,
+    "meas_ac_over_meas_dc_2dp": 0.96
+   }
+  }
+ },
+ "missing_forcing": {
+  "n_days_total": 153,
+  "n_days_missing_T": 7,
+  "B1": {
+   "n_daytime_samples_missing_T": 68,
+   "both_models_zero": true,
+   "measured_energy_share_pct": 0.2,
+   "RMSE_shaded_without": 401.2,
+   "RMSE_shaded_drop": 2.2,
+   "n_daytime_samples_missing_wind_only": 31
+  },
+  "B2": {
+   "n_daytime_samples_missing_T": 70,
+   "both_models_zero": true,
+   "measured_energy_share_pct": 0.2,
+   "RMSE_shaded_without": 444.9,
+   "RMSE_shaded_drop": 1.4,
+   "n_daytime_samples_missing_wind_only": 31
+  }
+ },
+ "huld_floor": {
+  "G_Wm2_at_module_C": {
+   "10": 20.5,
+   "25": 23.7,
+   "40": 27.8
+  },
+  "G_Wm2_at_25C_round5": 25,
+  "output_max_pct": 1.4
+ },
+ "station_km": {
+  "geodesic_km": 9.77,
+  "quoted_km": 9.8
+ },
+ "als_density": {
+  "all_returns_per_m2": 9.3,
+  "first_returns_per_m2": 5.4,
+  "all_returns_per_m2_int": 9,
+  "returns_per_0.5m_column": 2
+ }
+}

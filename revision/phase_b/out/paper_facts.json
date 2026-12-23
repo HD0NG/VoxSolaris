@@ -1,0 +1,95 @@
+{
+ "sam": {
+  "B1_east_az60_149": {
+   "alt1_20": {
+    "mean_S": 0.98,
+    "share_partial_0.3_0.9": 0.08
+   },
+   "alt21_30": {
+    "mean_S": 0.78,
+    "share_partial_0.3_0.9": 0.82
+   },
+   "alt31_40": {
+    "mean_S": 0.42,
+    "share_partial_0.3_0.9": 0.72
+   }
+  },
+  "B1_south_az150_209": {
+   "alt11_20": {
+    "mean_S": 0.74,
+    "share_partial_0.3_0.9": 0.63
+   },
+   "alt31_52": {
+    "mean_S": 0.09,
+    "share_partial_0.3_0.9": 0.08
+   }
+  },
+  "B1_west_az240_299": {
+   "alt1_20": {
+    "mean_S": 0.95,
+    "share_partial_0.3_0.9": 0.14
+   }
+  },
+  "B1_az100_115": {
+   "alt1_9": {
+    "mean_S": 1.0,
+    "share_partial_0.3_0.9": 0.0
+   }
+  },
+  "B2N_west_az240_299": {
+   "alt1_20": {
+    "mean_S": 0.75,
+    "share_partial_0.3_0.9": 0.34
+   },
+   "alt21_30": {
+    "mean_S": 0.26,
+    "share_partial_0.3_0.9": 0.36
+   }
+  },
+  "B2S_west_az240_299": {
+   "alt1_20": {
+    "mean_S": 0.91,
+    "share_partial_0.3_0.9": 0.29
+   },
+   "alt21_30": {
+    "mean_S": 0.57,
+    "share_partial_0.3_0.9": 0.79
+   }
+  },
+  "B2N_east_az60_209": {
+   "alt1_20": {
+    "mean_S": 0.99,
+    "share_partial_0.3_0.9": 0.02
+   }
+  },
+  "B2S_east_az60_209": {
+   "alt1_20": {
+    "mean_S": 0.93,
+    "share_partial_0.3_0.9": 0.21
+   }
+  },
+  "sunpath_zone": {
+   "share_of_bins_pct": 70,
+   "share_of_diffuse_weight_pct": 73,
+   "mean_S": {
+    "B1": 0.31,
+    "B2N": 0.15,
+    "B2S": 0.23
+   }
+  }
+ },
+ "case_0704_1015": {
+  "measured_W": 1167.0,
+  "shaded_W": 1799.0,
+  "unshaded_W": 2196.0,
+  "model_transmittance": 0.82,
+  "measured_transmittance": 0.53,
+  "sun_azimuth_deg": 131.0,
+  "sun_elevation_deg": 43.0,
+  "ghi_min": 599.0,
+  "ghi_max": 723.0,
+  "dni_min": 858.0,
+  "dni_max": 885.0,
+  "window_utc": "06:50-08:30"
+ }
+}
